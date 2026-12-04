@@ -1,0 +1,34 @@
+# Dependencies & Build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Environment & Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+
+# Logs & Editor / OS files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+folderico-fld_*.ico
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Local AI / Tooling artifacts
+.playwright-mcp/
+repomix-output.xml
+dashboard_final_evidence.png
